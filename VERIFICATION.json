@@ -1,0 +1,11 @@
+{
+ "command": "python3 -m cain_products selftest enterprise-verification",
+ "result": "2 checks pass",
+ "checks": [
+  "counts_right",
+  "problem_named"
+ ],
+ "example_command": "python3 -m cain_products run enterprise-verification --input example/input.json",
+ "example_result": "see output.json",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
